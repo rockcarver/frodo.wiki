@@ -7,14 +7,20 @@ Lib-frodo folder philosophy should always be as flat and transparent as possible
 
 ### Why would I import a singular binding?
 You can like this for just that binding
-```js import { import } from "lib-frodo/src/bindings/scripts"```
+```js 
+import { import } from "lib-frodo/src/bindings/scripts"
+```
 
 _or_ 
 
 you can import like this for all of lib-frodo
-```js import { scripts } from "lib-frodo/src"```
+```js 
+import { scripts } from "lib-frodo/src"
+```
 and call like this:
-```js scripts.import```
+```js 
+scripts.import
+```
 
 
 ### Why are bindings prefixed with a dollar `$`
