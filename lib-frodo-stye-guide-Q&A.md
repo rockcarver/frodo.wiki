@@ -1,3 +1,11 @@
+## On state
+### How does lib-frodo handle state?
+The state we are talking about is the details needed to interact with a ForgeRock AM tenant, that includes, tenant URL, and other state used across commands.
+
+Clients have different ways of maintaining state, a CLI might have access to a database or filesystem, a browser on the other hand, will not. Although this is exaggerated example because its unlikely their will be a use case for Frodo running in a browser, it might be possible in something like [Electron](https://www.electronjs.org/) GUI which is part node.js based server side tool part browser, it could still access the database, however it could choose to maintain state in an indexdb database inside the browser side of Electron which is advantageous. There are cultural considerations for a client fitting into a particular idiomatic way of doing things, a vs-code FRoDo extension may also have limitations on how it is supposed to store state, therefore lib-frodo will not offer a built in persistence and state storage layer, leaving that to the client.
+
+lib-frodo does arrange state in a central location, similar to most modern JavaScript applications where a central store is used. This state is held until the process exits and the allocated memory is cleared. 
+
 ## On Imports
 ### 💰 Why are bindings prefixed with a dollar? `$`
 JavaScript keywords such as `import` and `export` have been greedily snatched up by the language so when the time comes, and we to define import or export functions, we can either choose to be specific or short and snappy.
