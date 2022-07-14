@@ -1,4 +1,4 @@
-## On state
+## On State
 ### How does lib-frodo handle state?
 The state we are talking about is the details needed to interact with a ForgeRock AM tenant, which includes, tenant URL, and other state used internally across the library at runtime.
 
