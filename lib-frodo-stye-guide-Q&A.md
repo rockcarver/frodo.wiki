@@ -1,5 +1,5 @@
 ## On Imports
-### 💰 Why are bindings prefixed with a dollar `$`
+### 💰 Why are bindings prefixed with a dollar? `$`
 JavaScript keywords such as `import` and `export` have been greedily snatched up by the language so when the time comes, and we to define import or export functions, we can either choose to be specific or short and snappy.
 `importScript` seems a little redundant when the file it comes out of is called "scripts.js".
 
